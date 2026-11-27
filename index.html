@@ -244,5 +244,13 @@
       <div class="footer-links"><a href="mailto:bonjour@aldaffah.com">Contact</a><a href="#top">Retour en haut ↑</a></div>
     </div>
   </footer>
+  <script>
+    document.querySelectorAll(".button").forEach((button) => {
+      button.addEventListener("click", (event) => {
+        event.preventDefault();
+        alert("Cette entreprise est fictive.");
+      });
+    });
+  </script>
 </body>
 </html>
